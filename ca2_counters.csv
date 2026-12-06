@@ -1,0 +1,36 @@
+counter,street_type,counter_code
+Aston Quay/Fitzgeralds,Mixed,0.0
+Bachelors walk/Bachelors way,Mixed,1.0
+Baggot st lower/Wilton tce inbound,Office,2.0
+Baggot st upper/Mespil rd/Bank,Office,
+Capel st/Mary street,Shopping,3.0
+College Green/Bank Of Ireland,Mixed,4.0
+College Green/Church Lane,Mixed,5.0
+College st/Westmoreland st,Mixed,6.0
+D'olier st/Burgh Quay,Mixed,7.0
+Dame Street/Londis,Mixed,8.0
+Dawson Street Replacement,Mixed,
+Dawson Street/Molesworth,Mixed,9.0
+Grafton Street / Nassau Street / Suffolk Street,Shopping,10.0
+Grafton Street/CompuB,Shopping,11.0
+Grafton st/Monsoon,Shopping,12.0
+Grand Canal st upp/Clanwilliam place,Office,13.0
+Grand Canal st upp/Clanwilliam place/Google,Office,14.0
+Henry Street/Coles Lane/Dunnes,Shopping,15.0
+Liffey st/Halfpenny Bridge,Mixed,
+Mary st/Jervis st,Shopping,16.0
+Newcomen Bridge/Charleville mall inbound,Residential,
+Newcomen Bridge/Charleville mall outbound,Residential,
+North Wall Quay/Samuel Beckett bridge East,Office,17.0
+North Wall Quay/Samuel Beckett bridge West,Office,18.0
+O'Connell St/Parnell St/AIB,Mixed,19.0
+O'Connell St/Pennys,Shopping,
+O'Connell st/Princes st North,Mixed,20.0
+Phibsborough Rd/Enniskerry Road,Residential,
+Phibsborough Rd/Munster St,Residential,
+Richmond st south/Portabello Harbour inbound,Residential,
+Richmond st south/Portabello Harbour outbound,Residential,
+Talbot st/Guineys,Shopping,
+Talbot st/Murrays Pharmacy,Shopping,21.0
+Westmoreland Street East/Fleet street,Mixed,22.0
+Westmoreland Street West/Carrolls,Mixed,23.0
